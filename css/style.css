@@ -40,6 +40,7 @@ img{max-width:100%;display:block}
 .btn-ghost{border:1px solid rgba(255,255,255,.24);color:var(--ink);background:rgba(255,255,255,.035);backdrop-filter:blur(10px)}
 .btn-ghost:hover{border-color:rgba(255,255,255,.72);background:rgba(255,255,255,.09);box-shadow:0 0 30px rgba(255,255,255,.13)}
 .btn-lg{padding:1.05rem 2.2rem;font-size:1.02rem}
+.project-actions{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center}
 .text-link{color:#fff;text-decoration:none;font-weight:650;border-bottom:1px solid rgba(255,255,255,.35);padding-bottom:.12rem}
 .text-link:hover{border-color:#fff;text-shadow:0 0 16px rgba(255,255,255,.5)}
 
